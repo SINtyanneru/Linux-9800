@@ -1,0 +1,13 @@
+[Unit]
+Description=Linux9800
+After=getty@tty1.service
+
+[Service]
+Type=idle
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/linux9800
+StandardOutput=tty
+TTYPath=/dev/tty1
+
+[Install]
+WantedBy=multi-user.target
